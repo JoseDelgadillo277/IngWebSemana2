@@ -8,7 +8,7 @@
 </head>
 <body>
 
-<h2>Operaciones en PHP</h2>
+<h2>Calculadora PHP - Jose</h2>
 
 <!-- Multiplicación -->
 <h3>Multiplicación</h3>
