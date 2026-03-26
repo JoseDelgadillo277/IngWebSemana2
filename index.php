@@ -37,5 +37,11 @@
     <button type="submit">Calcular</button>
 </form>
 
+<h3>Fibonacci</h3>
+<form action="fibonacci.php" method="POST">
+    Cantidad de términos: <input type="number" name="num" required><br>
+    <button type="submit">Calcular</button>
+</form>
+
 </body>
 </html>
